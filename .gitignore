@@ -1,0 +1,5 @@
+# Java compiled files
+*.class
+
+# Greenfoot context and editor cache files
+*.ctxt
